@@ -25,5 +25,7 @@ You need to setup this plugin like any other Spigot plugin's :
 # Permissions
 
 # Config
+All config files examples can be found here : https://github.com/AutoPluginsDev/Documentation/tree/main/ACMD
+(Please watch the date of the commit and ask a dev on discord if isnt up to date)
 
 # Examples
