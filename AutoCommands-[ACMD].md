@@ -25,3 +25,5 @@ You need to setup this plugin like any other Spigot plugin's :
 # Permissions
 
 # Config
+
+# Examples
