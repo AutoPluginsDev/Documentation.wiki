@@ -1,10 +1,12 @@
 # Overview
-Autocommands is a plugin who allow you to create and automate commands.
+AutoCommands is a Spigot plugin who allow you to create and automate commands for your Minecraft servers.
+
 Including : 
-* Custom Message
+* Fully custom Message
 * Delay Between each commands 
 * Delay before start
 * How many times the command must be executed
+* Scheduled start-up
 
 
 ***
