@@ -20,7 +20,7 @@ You need to setup this plugin like any other Spigot plugin's :
 1. Restart the server (avoid /reload)
 1. Configure and enjoy !
 
-To prevent operators from seeing all the commands executed in the console it is recommended to set `broadcast-console-to-ops =false` in your _server.properties _.
+To prevent operators from seeing all the commands executed in the console it is recommended to set `broadcast-console-to-ops=false` in your _server.properties _.
 
 # Commands
 
