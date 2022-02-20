@@ -39,6 +39,10 @@ Commands  to use in-game:
 > Only 24h format is currently supported. 
 > See : https://www.wikihow.com/Convert-from-24-Hour-to-12-Hour-Time#Changing-12-Hour-Time-to-24-Hour-Time
 
+* `/acmd delete <name>` : Delete a ACMD.
+* `/acmd enable <name>` : Start the ACMD cycle manually.
+* `/acmd disable <name>` : Disable the ACMD cycle.
+* `/acmd list` : List of all ACMD load.
 
 # Permissions
 
