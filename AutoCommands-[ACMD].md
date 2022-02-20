@@ -13,6 +13,7 @@ Including :
 
 ***
 
+
 # Installation
 You need to setup this plugin like any other Spigot plugin's :
 1. Download the **last and compatible** version for your server.
@@ -46,8 +47,14 @@ Commands  to use in-game:
 
 # Permissions
 
+* `acmd.*`: Give all permissions
+
+* `acmd.reload`: Allow to reload the plugin config, lang and commands files.
+* `acmd.admin` : Allow to create and manage ACMD
+
 # Config
 All config files examples can be found here : https://github.com/AutoPluginsDev/Documentation/tree/main/ACMD
 (Please watch the date of the commit and ask a dev on discord if isnt up to date)
 
-# Examples
+Examples can be found in commands default files.
+If you have any questions about ask help on Discord.
