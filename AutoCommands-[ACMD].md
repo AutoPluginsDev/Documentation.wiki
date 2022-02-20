@@ -23,6 +23,22 @@ You need to setup this plugin like any other Spigot plugin's :
 To prevent operators from seeing all the commands executed in the console it is recommended to set `broadcast-console-to-ops=false` in your _server.properties_.
 
 # Commands
+Commands  to use in-game:
+
+* Create a new ACMD : `/acmd new <name> <cycle> <delay> <number of executions> <command>`
+   * name : The name of the command, this name will not have any impact, you can even have two commands with the same name.
+   * cycle (in ticks => 20ticks = 1s), the delay between each execution
+   * delay (in ticks => 20ticks = 1s), the delay between the activation of the ACMD and the first execution. The activation can be manually, auto(DailyExecutionTime), or if already enable when server start. 
+   * number of execution : how many cycles do the server have to do before the ACMD goes back to disable
+   * command : The command without `\`, you can use colors codes such as `&a`. You can add more later.
+
+* Edit the ACMD : `/acmd edit <name> ...`
+   * `..addCommand <command>` : add a new command in the list.
+   * `..removeCommand <ID>` : remove a command in the list. 
+   * `..setDailyExecutionTime <hour>` : set a clock that will automatically activate the ACMD. `<hour>` format : `hhHmm` eg: `18H42` (6PM42)
+> Only 24h format is currently supported. 
+> See : https://www.wikihow.com/Convert-from-24-Hour-to-12-Hour-Time#Changing-12-Hour-Time-to-24-Hour-Time
+
 
 # Permissions
 
