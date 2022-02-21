@@ -35,16 +35,18 @@ Commands  to use in-game:
    * `number of executions` : how many cycles do the server have to do before the ACMD goes back to disable
    * `command` : The command without `/`, you can use colors codes such as `&a`. You can add more later.
 
-* Edit the ACMD : `/acmd edit <name> ...`
+By default ACMD are disable to enable it use `/acmd enable <id>`
+
+* Edit the ACMD : `/acmd edit <id> ...`
    * `..addCommand <command>` : add a new command in the list.
    * `..removeCommand <ID>` : remove a command in the list. 
    * `..setDailyExecutionTime <hour>` : set a clock that will automatically activate the ACMD. `<hour>` format : `hhHmm` eg: `18H42` (6PM42)
 > Only 24h format is currently supported. 
 > See : https://www.wikihow.com/Convert-from-24-Hour-to-12-Hour-Time#Changing-12-Hour-Time-to-24-Hour-Time
 
-* `/acmd delete <name>` : Delete a ACMD.
-* `/acmd enable <name>` : Start the ACMD cycle manually.
-* `/acmd disable <name>` : Disable the ACMD cycle.
+* `/acmd delete <id>` : Delete a ACMD.
+* `/acmd enable <id>` : Start the ACMD cycle manually.
+* `/acmd disable <id>` : Disable the ACMD cycle.
 * `/acmd list` : List of all ACMD load.
 
 # Permissions
