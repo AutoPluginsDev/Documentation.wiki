@@ -62,7 +62,7 @@ By default ACMD are disable to enable it use `/acmd enable <id>`
 * `acmd.admin` : Allow to create and manage ACMD
 
 # Config
-All config files examples can be found here : https://github.com/AutoPluginsDev/Documentation/tree/main/ACMD
+All config files examples can be found [here](./../../tree/main/ACMD).
 (Please watch the date of the commit and ask a dev on discord if isnt up to date)
 
 Examples can be found in commands default files.
