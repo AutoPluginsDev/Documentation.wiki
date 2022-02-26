@@ -7,6 +7,7 @@ Including :
 * Delay before start
 * How many times the command must be executed
 * Scheduled start-up
+* 
 
 
 ***
@@ -28,9 +29,9 @@ To prevent operators from seeing all the commands executed in the console it is 
 # Commands
 Commands  to use in-game:
 
-* Create a new ACMD : `/acmd new <name> <cycle> <delay> <number of executions> <command>`
+* Create a new ACMD : `/acmd new <name> <period> <delay> <number of executions> <command>`
    * `name `: The name of the command, this name will not have any impact, you can even have two commands with the same name.
-   * `cycle `(in ticks => 20ticks = 1s), the delay between each execution
+   * `period`(in ticks => 20ticks = 1s), the delay between each execution
    * `delay `(in ticks => 20ticks = 1s), the delay between the activation of the ACMD and the first execution. The activation can be manually, auto(DailyExecutionTime), or if already enable when server start. 
    * `number of executions` : how many cycles do the server have to do before the ACMD goes back to disable
    * `command` : The command without `/`, you can use colors codes such as `&a`. You can add more later.
@@ -44,10 +45,14 @@ By default ACMD are disable to enable it use `/acmd enable <id>`
 > Only 24h format is currently supported. 
 > See : https://www.wikihow.com/Convert-from-24-Hour-to-12-Hour-Time#Changing-12-Hour-Time-to-24-Hour-Time
 
+* `/acmd run <id>` : Launch the ACMD without wait the daily execution time.
+* `/acmd stop <id>` : Stop a current ACMD.
+* `/acmd force <id>` : Run the ACMD once time without checking if enable, disable, or any other conditions.
 * `/acmd delete <id>` : Delete a ACMD.
-* `/acmd enable <id>` : Start the ACMD cycle manually.
-* `/acmd disable <id>` : Disable the ACMD cycle.
-* `/acmd list` : List of all ACMD load.
+* `/acmd enable <id>` : Allow the ACMD to be run.
+* `/acmd disable <id>` : Deny the ACMD to be run.
+* `/acmd list (page)` : List of all ACMD load.
+* `/acmd info <id>` : Get the information about one ACMD.
 
 # Permissions
 
