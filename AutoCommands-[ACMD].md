@@ -7,7 +7,6 @@ Including :
 * Delay before start
 * How many times the command must be executed
 * Scheduled start-up
-* 
 
 
 ***
