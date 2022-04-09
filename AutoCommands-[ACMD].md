@@ -60,7 +60,7 @@ By default ACMD are disable to enable it use `/acmd enable <id>`
 * `/acmd edit <id>`: Open the editor menu for the claimed acmd.
 
 ***
-The editor allow you to modify the acmd parameters : 
+The editor allow you to modify the acmd attributs: 
 
 * `Activation` : clickable in the GUI
 * `running` : clickable in the GUI
@@ -69,8 +69,8 @@ The editor allow you to modify the acmd parameters :
 * `Delay`: Type in the chat after clicking in the GUI
 * `repetition`: Type in the chat after clicking in the GUI
 * `commands`: Type in the chat after clicking in the GUI
- * you will only be able to add commands in the GUI.
- * To delete a command please use `..removeCommand <ID>` : remove a command in the list. 
+  * you will only be able to add commands in the GUI.
+  * To delete a command please use /acmd edit <id>`..removeCommand <ID>` : remove a command in the list. 
 * `message` : Type in the chat after clicking in the GUI
 * Daily scheduler : Type in the chat after clicking in the GUI
 
