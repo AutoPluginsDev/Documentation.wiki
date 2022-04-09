@@ -53,6 +53,28 @@ By default ACMD are disable to enable it use `/acmd enable <id>`
 * `/acmd list (page)` : List of all ACMD load.
 * `/acmd info <id>` : Get the information about one ACMD.
 
+# GUI
+
+* `/acmdeditor`: Open the main menu of the GUI, here you can choose a command, click on it and modify it.
+
+* `/acmd edit <id>`: Open the editor menu for the claimed acmd.
+
+***
+The editor allow you to modify the acmd parameters : 
+
+* `Activation` : clickable in the GUI
+* `running` : clickable in the GUI
+* `Name` : Type in the chat after clicking in the GUI
+* `Period`: Type in the chat after clicking in the GUI
+* `Delay`: Type in the chat after clicking in the GUI
+* `repetition`: Type in the chat after clicking in the GUI
+* `commands`: Type in the chat after clicking in the GUI
+ * you will only be able to add commands in the GUI.
+ * To delete a command please use `..removeCommand <ID>` : remove a command in the list. 
+* `message` : Type in the chat after clicking in the GUI
+* Daily scheduler : Type in the chat after clicking in the GUI
+
+
 # Permissions
 
 * `acmd.*`: Give all permissions
