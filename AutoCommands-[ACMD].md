@@ -74,6 +74,9 @@ The editor allow you to modify the acmd attributs:
 * `message` : Type in the chat after clicking in the GUI
 * Daily scheduler : Type in the chat after clicking in the GUI
 
+*You can also create new ACMD with the green button in the bottom of the main menu.
+*You can delete an acmd via its menu.
+
 
 # Permissions
 
