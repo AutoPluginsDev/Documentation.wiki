@@ -7,6 +7,7 @@ Including :
 * Delay before start
 * How many times the command must be executed
 * Scheduled start-up
+* Placeholders
 
 
 ***
@@ -91,3 +92,26 @@ All config files examples can be found [here](./../tree/main/ACMD).
 
 Examples can be found in commands default files.
 If you have any questions about ask help on Discord.
+
+# PAPI
+
+ACMD support PAPI placeholder's in command.
+> See  https://wiki.placeholderapi.com for more info.
+
+In this example below, the server repeatedly say the result of 5 x 2.
+
+```yml
+acmd2:
+  active: true
+  TaskParameters:
+    name: myNewAcmd
+    cycle: 0
+    delay: 10
+    repetition: 4
+    running: false
+    commands:
+   - 'say %math_5*2% ' # <-- Here is the use of placeholders
+    message: ''
+  DailySchedulerParameters:
+    time: ''
+```
