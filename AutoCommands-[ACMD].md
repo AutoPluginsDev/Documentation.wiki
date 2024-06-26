@@ -30,13 +30,15 @@ To prevent operators from seeing all the commands executed in the console it is 
 Commands  to use in-game:
 
 * Create a new ACMD : `/acmd new <name> <period> <delay> <number of executions> <command>`
-   * `name `: The name of the command, this name will not have any impact, you can even have two commands with the same name.
+   * `name`: The name of the command, this name will not have any impact, you can even have two commands with the same name.
    * `period`(in ticks => 20ticks = 1s), the delay between each execution
    * `delay `(in ticks => 20ticks = 1s), the delay between the activation of the ACMD and the first execution. The activation can be manually, auto(DailyExecutionTime), or if already enable when server start. 
    * `number of executions` : how many cycles do the server have to do before the ACMD goes back to disable
    * `command` : The command without `/`, you can use colors codes such as `&a`. You can add more later.
 
 By default ACMD are disable to enable it use `/acmd enable <id>`
+
+> You can use the [editor (GUI)](https://github.com/AutoPluginsDev/Documentation/wiki/AutoCommands-%5BACMD%5D#gui) for greater simplicity
 
 * Edit the ACMD : `/acmd edit <id> ...`
    * `..addCommand <command>` : add a new command in the list.
@@ -53,7 +55,7 @@ By default ACMD are disable to enable it use `/acmd enable <id>`
 * `/acmd disable <id>` : Deny the ACMD to be run.
 * `/acmd list (page)` : List of all ACMD load.
 * `/acmd info <id>` : Get the information about one ACMD.
-
+* `/acmdtime` : Get the current time of the server. Usefull for debuging/test the daily execution. (since 1.5.9)
 # GUI
 
 * `/acmdeditor`: Open the main menu of the GUI, here you can choose a command, click on it and modify it.
