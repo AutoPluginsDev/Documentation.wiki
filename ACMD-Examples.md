@@ -79,3 +79,6 @@ acmd2:
 ```
 
 note that you can use these trigger values: onPlayerJoin, onPlayerQuit, onServerEnable
+Soon you will be able to use the player that joined inside of the acmd as a placeHolder.
+
+
