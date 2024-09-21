@@ -58,4 +58,24 @@ acmd2:
 ```
 
 
+## When Server starts, say something
 
+```
+acmd2:
+  active: true
+  TaskParameters:
+    name: On_start
+    cycle: 200
+    delay: 0
+    repetition: 1
+    running: false
+    commands:
+    - say someting
+    message: ''
+  DailySchedulerParameters:
+    time: ''
+  TriggerParameters:
+    trigger: 'onServerEnable'
+```
+
+note that you can use these trigger values: onPlayerJoin, onPlayerQuit, onServerEnable
